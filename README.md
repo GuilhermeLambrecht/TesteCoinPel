@@ -3,6 +3,8 @@
 Sistema web administrativo (monolítico) para o gerenciamento de **viagens de turismo**, **veículos**, **motoristas** e **usuários administradores**, com autenticação, troca de senha obrigatória no primeiro acesso e uma **API REST** para consulta das viagens.
 
 > Projeto desenvolvido como Teste Prático de Desenvolvimento de Software — **COINPEL / Prefeitura Municipal de Pelotas**.
+>
+> **Vídeo de demonstração:** https://www.youtube.com/watch?v=ifDy1NTs0_g
 
 ---
 
@@ -30,9 +32,9 @@ Sistema web administrativo (monolítico) para o gerenciamento de **viagens de tu
 
 | Categoria      | Tecnologia                  | Versão  | Função no projeto                   |
 | -------------- | --------------------------- | ------- | ----------------------------------- |
-| Linguagem      | **PHP**                     | 8.5.7   | Linguagem base da aplicação         |
-| Framework      | **Laravel**                 | 13.15.0 | Estrutura MVC monolítica do sistema |
-| Banco de dados | **PostgreSQL**              | 18      | Persistência dos dados              |
+| Linguagem      | **PHP**                     | 8.2+    | Linguagem base da aplicação         |
+| Framework      | **Laravel**                 | 12.62.0 | Estrutura MVC monolítica do sistema |
+| Banco de dados | **PostgreSQL**              | 16      | Persistência dos dados              |
 | Estilização    | **Tailwind CSS**            | 4.x     | UI utilitária e responsiva          |
 | Bundler        | **Vite**                    | 7.3.5   | Compilação de assets (CSS/JS)       |
 | Autenticação   | **Laravel (Auth/Sanctum)**  | —       | Sessão web + token na API           |
@@ -498,6 +500,6 @@ depender do PostgreSQL.
 
 ## Autor
 
-**Guilherme Silva Lambrecht** — [GitHub](https://github.com/GuilhermeLambrecht) · [LinkedIn](https://www.linkedin.com/in/guilherme-lambrecht-3160253a1/)
+**Guilherme Silva Lambrecht** — [GitHub](https://github.com/GuilhermeLambrecht) · [LinkedIn](https://www.linkedin.com/in/guilhermelambrecht/)
 
-Teste prático desenvolvido para a **COINPEL — Empresa Municipal de Informática de Pelotas**.
+Teste prático desenvolvido para a **COINPEL — Companhia de Informática de Pelotas**.
